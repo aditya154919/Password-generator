@@ -1,0 +1,149 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #22222b;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 2rem;
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  width: 350px;
+}
+
+h1 {
+  text-align: center;
+  color: #4fc3f7;
+  margin-bottom: 20px;
+}
+
+.display {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #2e2e3a;
+  border-radius: 10px;
+  padding: 0.6rem;
+  margin-bottom: 20px;
+}
+
+.pass {
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #fff;
+  font-size: 1.1rem;
+  width: 100%;
+}
+
+[data-copy-btn] {
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  transition: transform 0.2s ease;
+}
+
+[data-copy-btn]:hover {
+  transform: scale(1.1);
+}
+
+[data-copymsg] {
+  font-size: 0.8rem;
+  color: #0f0;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+[data-copymsg].active {
+  opacity: 1;
+}
+
+.input-cont {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.length-cont {
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+}
+
+.slider {
+  width: 100%;
+  height: 6px;
+  border-radius: 10px;
+  background: #4fc3f7;
+  outline: none;
+  cursor: pointer;
+}
+
+.slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  height: 18px;
+  width: 18px;
+  border-radius: 50%;
+  background: #29b6f6;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  box-shadow: 0 0 10px #29b6f6;
+}
+
+input[type="checkbox"] {
+  accent-color: #4fc3f7;
+  transform: scale(1.1);
+  cursor: pointer;
+}
+
+label {
+  margin-left: 8px;
+  font-size: 0.95rem;
+}
+
+.strength {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.circle {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: gray;
+  box-shadow: 0 0 10px gray;
+  transition: background-color 0.3s, box-shadow 0.3s;
+}
+
+.generate-btn {
+  background: #03dac5;
+  color: black;
+  padding: 0.8rem;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.generate-btn:hover {
+  background: #00c8b4;
+  transform: scale(1.05);
+}

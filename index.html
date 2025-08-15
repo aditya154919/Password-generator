@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Password Generator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body style="background-color: rgb(34, 34, 43);">
+    <div class="container">
+      <h1>Password Generator</h1>
+      <div class="display">
+        <input readonly placeholder="Password" class="pass" data-pass />
+        <button data-copy-btn>
+          <span data-copymsg></span>
+          <img src="images.png"  height="24" width="24" />
+        </button>
+      </div>
+      <div class="input-cont">
+        <div class="length-cont">
+          <p>Password length</p>
+          <p data-length>1</p>
+        </div>
+
+        <input
+          type="range"
+          min="1"
+          max="20"
+          class="slider"
+          step="1"
+          data-slider
+        />
+        <!-- checkbox -->
+        <div>
+          <input type="checkbox" id="uppercase" />
+          <label for="uppercase">Include Uppercase letters</label>
+        </div>
+        <div>
+          <input type="checkbox" id="lowercase" />
+          <label for="lowercase">Include Lowercase letters</label>
+        </div>
+        <div>
+          <input type="checkbox" id="numbers" />
+          <label for="numbers">Include Numbers letters</label>
+        </div>
+        <div>
+          <input type="checkbox" id="symbol" />
+          <label for="symbol">Include Symbol letters</label>
+        </div>
+
+        <!-- strength section -->
+
+        <div class="strength">
+          <p>Strength</p>
+          <div data-indicator class="circle"></div>
+        </div>
+        <!-- pass -->
+
+        <button class="generate-btn">Generate Password</button>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
